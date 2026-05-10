@@ -1,0 +1,6 @@
+tree c2bd54cb543b47109669e309c091892363a930f9
+parent a84d55db84495621e9f1c9543426f1d4587b050b
+author omkar273 <omkarsonawane622@gmail.com> 1739363620 +0530
+committer omkar273 <omkarsonawane622@gmail.com> 1739363620 +0530
+
+fix: improve styling of InvoiceLineItemTable for better visual separation and layout
